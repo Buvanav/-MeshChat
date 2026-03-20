@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1A5DB2</color>
+    <string name="app_name">MeshChat</string>
+    <string name="permission_rationale">MeshChat needs Bluetooth to connect with nearby devices and form a mesh network. No internet is required.</string>
+    <style name="Theme.MeshChat" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
